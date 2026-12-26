@@ -11,7 +11,7 @@
 #
 # perm  WANT  CMD...  — run yup-shuf CMD, sort its output, compare to WANT.
 # count N     CMD...  — run yup-shuf CMD, assert it emitted exactly N lines.
-set -eu
+set -o errexit -o nounset
 
 fails=0
 
